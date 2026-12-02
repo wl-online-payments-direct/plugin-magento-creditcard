@@ -9,7 +9,9 @@ class CreditCardTypeOptions implements OptionSourceInterface
 {
     public const AE_CONFIG_VALUE = 'americanexpress';
     public const CB_CONFIG_VALUE = 'cartebancaire';
+    public const DK_CONFIG_VALUE = 'dankort';
     public const DC_CONFIG_VALUE = 'dinersclub';
+    public const DI_CONFIG_VALUE = 'discover';
     public const JCB_CONFIG_VALUE = 'jcb';
     public const M_CONFIG_VALUE = 'maestro';
     public const MC_CONFIG_VALUE = 'mastercard';
@@ -22,7 +24,9 @@ class CreditCardTypeOptions implements OptionSourceInterface
         self::MC_CONFIG_VALUE => 3,
         self::UPI_CONFIG_VALUE => 56,
         self::M_CONFIG_VALUE => 117,
+        self::DK_CONFIG_VALUE => 123,
         self::JCB_CONFIG_VALUE => 125,
+        self::DI_CONFIG_VALUE => 128,
         self::CB_CONFIG_VALUE => 130,
         self::DC_CONFIG_VALUE => 132
     ];
@@ -42,8 +46,16 @@ class CreditCardTypeOptions implements OptionSourceInterface
                 'label' => __('Carte Bancaire')
             ],
             [
+                'value' => self::DK_CONFIG_VALUE,
+                'label' => __('Dankort')
+            ],
+            [
                 'value' => self::DC_CONFIG_VALUE,
                 'label' => __('Diners Club')
+            ],
+            [
+                'value' => self::DI_CONFIG_VALUE,
+                'label' => __('Discover')
             ],
             [
                 'value' => self::JCB_CONFIG_VALUE,
