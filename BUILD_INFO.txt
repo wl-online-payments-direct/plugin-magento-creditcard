@@ -1,1 +1,1 @@
-Built from Worldline-Plugins/plugin-magento-creditcard-PRE-RELEASE@1.63.0 on Wed Dec  2 15:02:36 UTC 2026
+Built from Worldline-Plugins/plugin-magento-creditcard-PRE-RELEASE@1.63.0 on Wed Dec  2 15:12:47 UTC 2026
