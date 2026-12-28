@@ -8,7 +8,7 @@
                 <allow_specific_currency>0</allow_specific_currency>
                 <allow_specific_customer_group>0</allow_specific_customer_group>
                 <allowspecific>0</allowspecific>
-                <title>Credit Card (Worldline Online Payments)</title>
+                <title>Credit Card (Worldline GoPay)</title>
                 <payment_action>authorize_capture</payment_action>
                 <active>0</active>
                 <is_gateway>1</is_gateway>
@@ -41,7 +41,7 @@
             <worldline_cc_vault>
                 <model>Worldline\CreditCard\Model\Method\Vault\CCVault\Virtual</model>
                 <active>0</active>
-                <title>Stored Cards (Worldline Online Payments)</title>
+                <title>Stored Cards (Worldline GoPay)</title>
                 <group>worldline_group</group>
             </worldline_cc_vault>
         </payment>
